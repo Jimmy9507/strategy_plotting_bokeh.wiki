@@ -1,4 +1,5 @@
 *  Welcome to the strategy_plotting_bokeh 1. wiki!
+This is some charts I developed when I worked as a data engineer intern in Ricequant, Shenzhen.
 * [Cumulative Returns（line charts)](images/screenshot-1.png)
 * [Rolling Sharpe ratio(line charts](images/screenshot-2.png)
 *  [Monthly returns(heat map](images/screenshot-3.png)
