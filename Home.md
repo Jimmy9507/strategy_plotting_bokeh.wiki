@@ -6,8 +6,6 @@ This is some charts I developed when I worked as a data engineer intern in Riceq
 *  [Flash Crash(line charts)](images/screenshot-4.png)
 *  [Long/Short imposure(line charts)](images/screenshot-5.png)
 *  [Long/Short Max and Median Position Concentration(line charts)](images/screenshot-6.png)
-*  [chart7](images/screenshot-7.png)
-*  [chart8](images/screenshot-8.png)
 *  [Per round-trip trade](images/screenshot-9.png)
 *  [策略累计收益](images/screenshot-10.png)
 *  [累计净值](images/screenshot-11.png)
