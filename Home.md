@@ -1,5 +1,5 @@
 *  Welcome to the strategy_plotting_bokeh 1. wiki!
-* [Cumulative Returns（line charts)](images/screenshot-1.png)\n
+* [Cumulative Returns（line charts)](images/screenshot-1.png)
 * [Rolling Sharpe ratio(line charts](images/screenshot-2.png)
 *  [Monthly returns(heat map](images/screenshot-3.png)
 *  [Flash Crash(line charts)](images/screenshot-4.png)
