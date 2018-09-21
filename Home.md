@@ -1,10 +1,10 @@
 Welcome to the strategy_plotting_bokeh wiki!
-[Cumulative Returns](images/screenshot-1.png)
-[Rolling Sharpe ratio](images/screenshot-2.png)
-[Monthly returns](images/screenshot-3.png)
-[Flash Crash](images/screenshot-4.png)
-[Long/Short imposure](images/screenshot-5.png)
-[Long/Short Max and Median Position Concentration](images/screenshot-6.png)
+[Cumulative Returns（line charts)](images/screenshot-1.png)\n
+[Rolling Sharpe ratio(line charts](images/screenshot-2.png)
+[Monthly returns(heat map](images/screenshot-3.png)
+[Flash Crash(line charts)](images/screenshot-4.png)
+[Long/Short imposure(line charts)](images/screenshot-5.png)
+[Long/Short Max and Median Position Concentration(line charts)](images/screenshot-6.png)
 [chart7](images/screenshot-7.png)
 [chart8](images/screenshot-8.png)
 [Per round-trip trade](images/screenshot-9.png)
