@@ -31,4 +31,4 @@ This is some charts I developed when I worked as a data engineer intern in Riceq
 *  [Net Value of Different Periods - Share Disaster Drop (line Chart) ](images/screenshot-30.png)
 *  [Net Value of Special Period - Fuse Depression (line Chart) 
 ）](images/screenshot-31.png)
-*  [特殊时期净值-股灾后平稳期（折线图）](images/screenshot-32.png)
+*  [Net Value of Special Period - Stable Period after Stock Disaster (Line Chart)](images/screenshot-32.png)
